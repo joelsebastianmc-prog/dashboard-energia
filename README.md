@@ -19,7 +19,7 @@ EDA y están identificadas como tales.
 
 ## Aplicación publicada
 
-Pendiente: agregar aquí el enlace público de Streamlit Community Cloud.
+[Acceder al dashboard interactivo](https://dashboard-energia-joel-meneses.streamlit.app)
 
 ## Captura del dashboard
 
