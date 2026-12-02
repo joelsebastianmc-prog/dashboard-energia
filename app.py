@@ -491,3 +491,6 @@ st.caption(
     "Fuente: Global Power Plant Database. "
     "Dashboard basado en el análisis exploratorio de la Tarea 3."
 )
+
+st.subheader("Mensaje para la toma de decisiones")
+st.write('En los registros analizados, las centrales con mayor capacidad instalada tienden a presentar mayor generación estimada. Esto ayuda a comparar instalaciones, pero no demuestra que ampliar una central produzca automáticamente un aumento equivalente de energía. La generación es una estimación, no una medición directa. Antes de tomar decisiones de inversión, conviene revisar cómo se calculó y contrastarla con generación real, costos, demanda y condiciones locales.')
